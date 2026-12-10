@@ -532,6 +532,7 @@ a.project:hover .project-title { color: var(--text-hero); }
 .gallery.portrait .tile { aspect-ratio: 4 / 5; }
 .gallery.a4 .tile { aspect-ratio: 595 / 842; }
 .gallery.wide .tile { aspect-ratio: 16 / 9; }
+.gallery.ui .tile { aspect-ratio: 1280 / 832; }
 
 /* ============================================================
    CLICKABLE EXPERIENCE ROWS + PROJECT CARDS
