@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ashleshgavas.netlify.app/sitemap.xml
+Sitemap: https://ashlesh07.github.io/sitemap.xml
