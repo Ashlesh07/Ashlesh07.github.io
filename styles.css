@@ -506,13 +506,32 @@ a.project:hover .project-title { color: var(--text-hero); }
   transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
 
-.tile svg {
+.tile svg, .tile img {
   display: block;
   width: 100%;
   height: 100%;
+  object-fit: cover;
 }
 
 .tile:hover { transform: translateY(-3px); }
+
+/* graphics sub-sections -------------------------------------- */
+
+.gfx-group + .gfx-group { margin-top: 36px; }
+
+.sub-label {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: -0.04em;
+  color: var(--text);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+/* per-group tile ratios (no cropping — all assets share each ratio) */
+.gallery.portrait .tile { aspect-ratio: 4 / 5; }
+.gallery.a4 .tile { aspect-ratio: 595 / 842; }
+.gallery.wide .tile { aspect-ratio: 16 / 9; }
 
 /* ============================================================
    CLICKABLE EXPERIENCE ROWS + PROJECT CARDS
