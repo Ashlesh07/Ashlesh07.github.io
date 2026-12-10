@@ -23,7 +23,7 @@
     ]
   }
   </script>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f7fafc'/%3E%3Ctext x='16' y='22' font-family='Inter,Arial,sans-serif' font-size='17' font-weight='800' fill='%23191919' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
@@ -37,7 +37,7 @@
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-head">
         <a class="logo" href="./" aria-label="Ashlesh Gavas — Home">
-          <span class="logo-mark" aria-hidden="true">A</span>
+          <span class="logo-mark" aria-hidden="true"><img src="assets/avatar.jpg" alt=""></span>
           <span class="logo-name">Ashlesh Gavas</span>
         </a>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
@@ -49,20 +49,61 @@
       <nav class="nav" id="nav" aria-label="Main">
         <div class="nav-group">
           <a class="nav-item nav-about" href="#">
-            <span class="nav-avatar" aria-hidden="true">A</span>
+            <span class="nav-avatar" aria-hidden="true"><img src="assets/avatar.jpg" alt=""></span>
             <span>About</span>
           </a>
         </div>
 
         <div class="nav-group">
-          <p class="nav-label">Projects</p>
-          <a class="nav-item" href="#core-banking">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18M5 10v8m4-8v8m6-8v8m4-8v8M3 21h18M12 3l9 5H3l9-5z"/></svg>
-            <span>Core Banking</span>
+          <p class="nav-label">Experience</p>
+          <a class="nav-item" href="#experience">
+            <span class="exp-logo l-blue" aria-hidden="true">ID</span>
+            <span>IDSSPL Technologies</span>
           </a>
+          <a class="nav-item" href="#experience">
+            <span class="exp-logo l-lime" aria-hidden="true">IH</span>
+            <span>IHSUK Technologies</span>
+          </a>
+          <a class="nav-item" href="#experience">
+            <span class="exp-logo l-orange" aria-hidden="true">UT</span>
+            <span>Urban Tobacco Machinery</span>
+          </a>
+          <a class="nav-item" href="#experience">
+            <span class="exp-logo l-slate" aria-hidden="true">BT</span>
+            <span>Biyani Technology</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <p class="nav-label">Personal Projects</p>
           <a class="nav-item" href="#phonepe">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
             <span>PhonePe Redesign</span>
+          </a>
+          <a class="nav-item" href="#ktm">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+            <span>KTM Web Design</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <a class="nav-item" href="#graphics">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1a1.6 1.6 0 0 1 1.6-1.7h2c3 0 5.5-2.5 5.5-5.6C22 6 17.5 2 12 2z"/><circle cx="6.5" cy="12.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/></svg>
+            <span>Graphics</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <a class="nav-item" href="#uidesigns">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            <span>UI Designs</span>
+          </a>
+        </div>
+
+        <div class="nav-group">
+          <a class="nav-item" href="#aiprompt">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/></svg>
+            <span>AI Prompt Designs</span>
           </a>
         </div>
 
@@ -112,11 +153,7 @@
           <!-- ===== HERO ===== -->
           <section class="hero" aria-label="Introduction">
             <span class="hero-avatar reveal" aria-hidden="true">
-              <svg viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="Ashlesh Gavas">
-                <defs><linearGradient id="av" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e4ff6"/><stop offset="1" stop-color="#1d9bf0"/></linearGradient></defs>
-                <circle cx="20" cy="20" r="20" fill="url(#av)"/>
-                <text x="20" y="25.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">AG</text>
-              </svg>
+              <img src="assets/avatar.jpg" alt="" width="40" height="40">
             </span>
 
             <h1 class="hero-title reveal">UI/UX &amp; product designer focused on craft and shipped outcomes.</h1>
@@ -126,12 +163,12 @@
               <p>From research and flows to shipped UI.</p>
             </div>
 
-            <p class="hero-prev reveal"><span>Prev.</span> <strong>IHSUK, Biyani</strong></p>
+            <p class="hero-prev reveal"><span>Prev.</span> <strong>IDSSPL Technologies</strong></p>
 
             <div class="hero-meta reveal">
               <span class="chip">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                <span>India</span>
+                <span>Pune</span>
               </span>
               <span class="chip">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -141,7 +178,7 @@
           </section>
 
           <!-- ===== EXPERIENCE ===== -->
-          <section class="experience reveal" aria-label="Experience">
+          <section class="experience reveal" id="experience" aria-label="Experience">
             <p class="section-label">Experience</p>
             <ul class="exp-list">
               <li class="exp-row">
@@ -175,58 +212,12 @@
             </ul>
           </section>
 
-          <!-- ===== PROJECT 1 ===== -->
-          <article class="project reveal" id="core-banking">
-            <div class="project-text">
-              <p class="project-title">Core Banking Software Redesign</p>
-              <p class="project-role">Product Design · Live Project</p>
-              <p class="project-desc">Designed and optimized core banking and internet banking flows — intuitive navigation and seamless user journeys, with AI-assisted wireframing (Figma AI, Claude) to speed up delivery.</p>
-            </div>
-            <div class="project-cover" aria-hidden="true">
-              <svg viewBox="0 0 663 336" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="cg1" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0" stop-color="#151312"/><stop offset="1" stop-color="#0b1220"/>
-                  </linearGradient>
-                </defs>
-                <rect width="663" height="336" fill="url(#cg1)"/>
-                <g transform="translate(112,54)">
-                  <rect width="439" height="228" rx="10" fill="#191919" stroke="#2c2c2c"/>
-                  <path d="M0 10a10 10 0 0 1 10-10h419a10 10 0 0 1 10 10v22H0z" fill="#202020"/>
-                  <circle cx="16" cy="15" r="3.5" fill="#4a4a4a"/><circle cx="30" cy="15" r="3.5" fill="#4a4a4a"/><circle cx="44" cy="15" r="3.5" fill="#4a4a4a"/>
-                  <rect x="92" y="12" width="150" height="7" rx="3.5" fill="#2c2c2c"/>
-                  <rect x="0" y="32" width="86" height="196" fill="#151312"/>
-                  <rect x="12" y="46" width="62" height="6" rx="3" fill="#2c2c2c"/>
-                  <rect x="12" y="62" width="50" height="6" rx="3" fill="#2c2c2c"/>
-                  <rect x="12" y="78" width="58" height="6" rx="3" fill="#0e4ff6" opacity=".8"/>
-                  <rect x="12" y="94" width="44" height="6" rx="3" fill="#2c2c2c"/>
-                  <rect x="12" y="110" width="54" height="6" rx="3" fill="#2c2c2c"/>
-                  <rect x="100" y="46" width="106" height="52" rx="6" fill="#202020" stroke="#2c2c2c"/>
-                  <rect x="112" y="58" width="40" height="6" rx="3" fill="#4a4a4a"/>
-                  <rect x="112" y="72" width="64" height="12" rx="3" fill="#d4d4d4" opacity=".85"/>
-                  <rect x="216" y="46" width="106" height="52" rx="6" fill="#202020" stroke="#2c2c2c"/>
-                  <rect x="228" y="58" width="40" height="6" rx="3" fill="#4a4a4a"/>
-                  <rect x="228" y="72" width="52" height="12" rx="3" fill="#0e4ff6"/>
-                  <rect x="332" y="46" width="94" height="52" rx="6" fill="#202020" stroke="#2c2c2c"/>
-                  <rect x="344" y="58" width="34" height="6" rx="3" fill="#4a4a4a"/>
-                  <rect x="344" y="72" width="58" height="12" rx="3" fill="#d4d4d4" opacity=".85"/>
-                  <g transform="translate(100,112)">
-                    <rect width="326" height="104" rx="6" fill="#202020" stroke="#2c2c2c"/>
-                    <rect x="14" y="76" width="18" height="16" rx="2" fill="#2c2c2c"/>
-                    <rect x="40" y="62" width="18" height="30" rx="2" fill="#2c2c2c"/>
-                    <rect x="66" y="48" width="18" height="44" rx="2" fill="#0e4ff6"/>
-                    <rect x="92" y="56" width="18" height="36" rx="2" fill="#2c2c2c"/>
-                    <rect x="118" y="38" width="18" height="54" rx="2" fill="#0e4ff6"/>
-                    <rect x="144" y="50" width="18" height="42" rx="2" fill="#2c2c2c"/>
-                    <polyline points="182,74 204,60 226,66 248,44 270,50 292,30 312,36" fill="none" stroke="#c5ff41" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <rect x="14" y="14" width="70" height="7" rx="3.5" fill="#4a4a4a"/>
-                  </g>
-                </g>
-              </svg>
-            </div>
-          </article>
+          <!-- ===== PERSONAL PROJECTS ===== -->
+          <section aria-label="Personal Projects">
+            <p class="section-label">Personal Projects</p>
+            <div class="stack">
 
-          <!-- ===== PROJECT 2 ===== -->
+          <!-- ===== PROJECT 1 ===== -->
           <article class="project reveal" id="phonepe">
             <div class="project-text">
               <p class="project-title">PhonePe App Redesign</p>
@@ -274,6 +265,197 @@
               </svg>
             </div>
           </article>
+
+          <!-- ===== PROJECT 2 — KTM ===== -->
+          <article class="project reveal" id="ktm">
+            <div class="project-text">
+              <p class="project-title">KTM Web Design</p>
+              <p class="project-role">Web Design · Personal Project</p>
+              <p class="project-desc">Designed a high-energy marketing site for KTM — bold orange identity, performance-first hero, and a responsive product layout built to make the bikes the hero of the page.</p>
+            </div>
+            <div class="project-cover" aria-hidden="true">
+              <svg viewBox="0 0 663 336" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="ktmbg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#141414"/><stop offset="1" stop-color="#1c1000"/>
+                  </linearGradient>
+                </defs>
+                <rect width="663" height="336" fill="url(#ktmbg)"/>
+                <g transform="translate(112,44)">
+                  <rect width="439" height="248" rx="10" fill="#101010" stroke="#2c2c2c"/>
+                  <path d="M0 10a10 10 0 0 1 10-10h419a10 10 0 0 1 10 10v24H0z" fill="#1c1c1c"/>
+                  <circle cx="16" cy="15" r="3.5" fill="#4a4a4a"/><circle cx="30" cy="15" r="3.5" fill="#4a4a4a"/><circle cx="44" cy="15" r="3.5" fill="#4a4a4a"/>
+                  <rect x="92" y="12" width="150" height="7" rx="3.5" fill="#2c2c2c"/>
+                  <rect x="0" y="34" width="439" height="120" fill="#ff6b00"/>
+                  <text x="24" y="94" font-family="Inter,Arial,sans-serif" font-size="36" font-weight="800" fill="#141414">KTM</text>
+                  <rect x="24" y="106" width="150" height="8" rx="4" fill="#141414" opacity=".7"/>
+                  <rect x="24" y="120" width="110" height="8" rx="4" fill="#141414" opacity=".45"/>
+                  <rect x="298" y="66" width="117" height="58" rx="6" fill="#141414" opacity=".9"/>
+                  <path d="M310 112 l26-32 18 20 14-14 32 26z" fill="#ff6b00"/>
+                  <circle cx="332" cy="84" r="6" fill="#ffd23f"/>
+                  <g transform="translate(0,166)">
+                    <rect x="24" y="14" width="120" height="60" rx="6" fill="#1a1a1a" stroke="#2c2c2c"/>
+                    <rect x="160" y="14" width="120" height="60" rx="6" fill="#1a1a1a" stroke="#2c2c2c"/>
+                    <rect x="296" y="14" width="120" height="60" rx="6" fill="#1a1a1a" stroke="#2c2c2c"/>
+                    <rect x="36" y="30" width="60" height="6" rx="3" fill="#4a4a4a"/>
+                    <rect x="36" y="44" width="84" height="10" rx="3" fill="#ff6b00"/>
+                    <rect x="172" y="30" width="60" height="6" rx="3" fill="#4a4a4a"/>
+                    <rect x="172" y="44" width="70" height="10" rx="3" fill="#d4d4d4" opacity=".85"/>
+                    <rect x="308" y="30" width="60" height="6" rx="3" fill="#4a4a4a"/>
+                    <rect x="308" y="44" width="76" height="10" rx="3" fill="#d4d4d4" opacity=".85"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </article>
+
+            </div><!-- /.stack -->
+          </section>
+
+          <!-- ===== GRAPHICS ===== -->
+          <section class="reveal" id="graphics" aria-label="Graphics">
+            <p class="section-label">Graphics</p>
+            <div class="gallery">
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="gt1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c00"/><stop offset="1" stop-color="#ff2d55"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#gt1)"/>
+                  <circle cx="310" cy="66" r="88" fill="#191919" opacity=".92"/>
+                  <rect x="30" y="36" width="64" height="10" rx="5" fill="#fff" opacity=".85"/>
+                  <rect x="30" y="176" width="216" height="28" rx="4" fill="#191919"/>
+                  <rect x="30" y="214" width="152" height="28" rx="4" fill="#191919" opacity=".65"/>
+                  <rect x="30" y="252" width="96" height="14" rx="7" fill="#fff" opacity=".7"/>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="gt2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0d2b0d"/><stop offset="1" stop-color="#1f5a1f"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#gt2)"/>
+                  <circle cx="120" cy="150" r="86" fill="none" stroke="#c5ff41" stroke-width="14"/>
+                  <rect x="216" y="72" width="150" height="150" rx="10" fill="#c5ff41" opacity=".9"/>
+                  <rect x="240" y="102" width="102" height="14" rx="7" fill="#0d2b0d"/>
+                  <rect x="240" y="128" width="72" height="14" rx="7" fill="#0d2b0d" opacity=".6"/>
+                  <rect x="240" y="170" width="60" height="28" rx="14" fill="#0d2b0d"/>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="gt3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e4ff6"/><stop offset="1" stop-color="#7a1fe0"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#gt3)"/>
+                  <g fill="#fff" opacity=".92">
+                    <rect x="36" y="52" width="180" height="34" rx="6"/>
+                    <rect x="36" y="100" width="132" height="34" rx="6" opacity=".75"/>
+                    <rect x="36" y="148" width="92" height="34" rx="6" opacity=".5"/>
+                  </g>
+                  <circle cx="316" cy="212" r="66" fill="#191919" opacity=".85"/>
+                  <path d="M296 212 l14 14 26-30" stroke="#c5ff41" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== UI DESIGNS ===== -->
+          <section class="reveal" id="uidesigns" aria-label="UI Designs">
+            <p class="section-label">UI Designs</p>
+            <div class="gallery">
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="ut1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12131a"/><stop offset="1" stop-color="#23263a"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#ut1)"/>
+                  <g transform="translate(140,36)">
+                    <rect width="120" height="228" rx="16" fill="#0b0c10" stroke="#3a3f55"/>
+                    <rect x="46" y="8" width="28" height="5" rx="2.5" fill="#3a3f55"/>
+                    <rect x="12" y="26" width="96" height="40" rx="8" fill="#0e4ff6"/>
+                    <rect x="22" y="38" width="46" height="7" rx="3.5" fill="#fff" opacity=".9"/>
+                    <rect x="22" y="52" width="30" height="6" rx="3" fill="#fff" opacity=".55"/>
+                    <rect x="12" y="78" width="45" height="34" rx="6" fill="#191b26"/>
+                    <rect x="63" y="78" width="45" height="34" rx="6" fill="#191b26"/>
+                    <rect x="12" y="124" width="96" height="10" rx="5" fill="#191b26"/>
+                    <rect x="12" y="146" width="96" height="30" rx="8" fill="#14151d" stroke="#2c2f40"/>
+                    <rect x="12" y="186" width="96" height="30" rx="8" fill="#14151d" stroke="#2c2f40"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="ut2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f4f8"/><stop offset="1" stop-color="#d9deea"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#ut2)"/>
+                  <g transform="translate(48,52)">
+                    <rect width="304" height="196" rx="10" fill="#fff" stroke="#c6ccdb"/>
+                    <rect width="304" height="30" rx="10" fill="#eef1f7"/>
+                    <circle cx="16" cy="15" r="4" fill="#c6ccdb"/><circle cx="30" cy="15" r="4" fill="#c6ccdb"/><circle cx="44" cy="15" r="4" fill="#c6ccdb"/>
+                    <rect x="16" y="46" width="64" height="134" rx="6" fill="#eef1f7"/>
+                    <rect x="94" y="46" width="194" height="52" rx="6" fill="#0e4ff6"/>
+                    <rect x="108" y="62" width="90" height="8" rx="4" fill="#fff" opacity=".9"/>
+                    <rect x="108" y="78" width="60" height="6" rx="3" fill="#fff" opacity=".6"/>
+                    <rect x="94" y="110" width="92" height="70" rx="6" fill="#eef1f7"/>
+                    <rect x="196" y="110" width="92" height="70" rx="6" fill="#eef1f7"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="ut3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101418"/><stop offset="1" stop-color="#123128"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#ut3)"/>
+                  <g transform="translate(58,44)">
+                    <rect width="284" height="212" rx="12" fill="#0b0e11" stroke="#24352e"/>
+                    <rect x="20" y="22" width="120" height="12" rx="6" fill="#38544a"/>
+                    <rect x="20" y="52" width="244" height="64" rx="8" fill="#132420"/>
+                    <rect x="36" y="70" width="70" height="10" rx="5" fill="#c5ff41"/>
+                    <rect x="36" y="90" width="120" height="8" rx="4" fill="#38544a"/>
+                    <rect x="20" y="132" width="114" height="58" rx="8" fill="#132420"/>
+                    <rect x="150" y="132" width="114" height="58" rx="8" fill="#132420"/>
+                    <rect x="36" y="150" width="50" height="8" rx="4" fill="#38544a"/>
+                    <rect x="166" y="150" width="50" height="8" rx="4" fill="#38544a"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===== AI PROMPT DESIGNS ===== -->
+          <section class="reveal" id="aiprompt" aria-label="AI Prompt Designs">
+            <p class="section-label">AI Prompt Designs</p>
+            <div class="gallery">
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="at1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0533"/><stop offset="1" stop-color="#5f259f"/></linearGradient>
+                    <radialGradient id="at1g" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ff7ad9" stop-opacity=".8"/><stop offset="1" stop-color="#ff7ad9" stop-opacity="0"/></radialGradient>
+                  </defs>
+                  <rect width="400" height="300" fill="url(#at1)"/>
+                  <circle cx="200" cy="130" r="120" fill="url(#at1g)"/>
+                  <path d="M0 240 Q100 180 200 236 T400 224 V300 H0Z" fill="#1a0533" opacity=".8"/>
+                  <circle cx="316" cy="66" r="26" fill="#fff" opacity=".85"/>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="at2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04202e"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#at2)"/>
+                  <g stroke="#67e8f9" stroke-width="3" fill="none" opacity=".85">
+                    <path d="M-10 220 C80 140 140 260 220 170 S340 90 420 150"/>
+                    <path d="M-10 256 C90 190 150 290 230 210 S350 140 420 196" opacity=".55"/>
+                    <path d="M-10 184 C70 100 150 220 230 130 S350 50 420 110" opacity=".35"/>
+                  </g>
+                  <circle cx="310" cy="80" r="34" fill="#a5f3fc" opacity=".9"/>
+                </svg>
+              </div>
+              <div class="tile" aria-hidden="true">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                  <defs><linearGradient id="at3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2b1502"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs>
+                  <rect width="400" height="300" fill="url(#at3)"/>
+                  <g fill="none" stroke="#fed7aa" stroke-width="4" opacity=".9">
+                    <circle cx="200" cy="150" r="40"/>
+                    <circle cx="200" cy="150" r="76" opacity=".65"/>
+                    <circle cx="200" cy="150" r="112" opacity=".4"/>
+                  </g>
+                  <circle cx="200" cy="150" r="16" fill="#fff7ed"/>
+                  <path d="M40 40 l10 24 24 10-24 10-10 24-10-24-24-10 24-10z" fill="#fff7ed" transform="translate(40,10)"/>
+                </svg>
+              </div>
+            </div>
+          </section>
 
         </div><!-- /.page -->
 
