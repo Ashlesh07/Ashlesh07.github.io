@@ -816,6 +816,7 @@ a.project { text-decoration: none; color: inherit; }
 .case-band.grey { background: rgba(255, 255, 255, 0.03); }
 .case-band.lavender { background: rgba(147, 112, 219, 0.12); }
 .case-band.dark { background: #000; border-color: transparent; }
+.case-band.mist { background: #ebecee; border-color: transparent; }
 
 /* horizontal auto-moving reel (Final Design) ---------------- */
 
@@ -842,7 +843,7 @@ a.project { text-decoration: none; color: inherit; }
   margin: 0 -2px;
   border-radius: 0;
   border: none;
-  background: #000;
+  background: transparent;
 }
 
 @keyframes case-marquee {
