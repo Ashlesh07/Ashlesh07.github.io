@@ -80,7 +80,15 @@
     });
   }
 
-  /* ---------- 4. Appear on scroll ---------- */
+  /* ---------- 4. Autoplay videos (muted) ---------- */
+  document.querySelectorAll("video[autoplay]").forEach(function (v) {
+    v.muted = true;
+    v.defaultMuted = true;
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  });
+
+  /* ---------- 5. Appear on scroll ---------- */
   var reveals = document.querySelectorAll(".reveal");
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
