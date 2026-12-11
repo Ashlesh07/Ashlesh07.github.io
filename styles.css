@@ -815,6 +815,47 @@ a.project { text-decoration: none; color: inherit; }
 
 .case-band.grey { background: rgba(255, 255, 255, 0.03); }
 .case-band.lavender { background: rgba(147, 112, 219, 0.12); }
+.case-band.light { background: rgba(255, 255, 255, 0.92); border-color: transparent; }
+
+/* horizontal auto-moving carousel (Final Design) ----------- */
+
+.case-carousel {
+  overflow: hidden;
+  width: 100%;
+}
+
+.case-carousel-track {
+  display: flex;
+  width: max-content;
+  animation: case-marquee 32s linear infinite;
+}
+
+.case-carousel:hover .case-carousel-track {
+  animation-play-state: paused;
+}
+
+.case-carousel-track img {
+  display: block;
+  height: 340px;
+  width: auto;
+  flex: none;
+  margin-right: 32px;
+  border-radius: 8px;
+}
+
+@keyframes case-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 810px) {
+  .case-carousel-track img { height: 240px; margin-right: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .case-carousel { overflow-x: auto; }
+  .case-carousel-track { animation: none; }
+}
 
 @media (max-width: 810px) {
   .case-imgs.grid2,
