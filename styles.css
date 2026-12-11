@@ -645,6 +645,29 @@ a.project { text-decoration: none; color: inherit; }
   color: var(--text-muted);
 }
 
+.nda-tag {
+  margin: 8px 0 0;
+  padding: 22px 24px;
+  border: 1px solid rgba(245, 183, 49, 0.45);
+  background: rgba(245, 183, 49, 0.09);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.nda-tag p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  color: #f5c451;
+}
+
+.nda-tag a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* rich case-study blocks (Biyani-style pages) ---------------- */
 
 .case-subtitle {
