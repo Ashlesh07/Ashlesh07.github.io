@@ -88,7 +88,57 @@
     if (p && p.catch) p.catch(function () {});
   });
 
-  /* ---------- 5. Appear on scroll ---------- */
+  /* ---------- 5. Copy to clipboard (data-copy) ---------- */
+  function copyText(value) {
+    return new Promise(function (resolve, reject) {
+      var fallback = function () {
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = value;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          var ok = document.execCommand("copy");
+          document.body.removeChild(ta);
+          ok ? resolve() : reject(new Error("copy rejected"));
+        } catch (e) {
+          reject(e);
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(resolve, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+
+  document.querySelectorAll("[data-copy]").forEach(function (el) {
+    el.addEventListener("click", function (e) {
+      e.preventDefault();
+      var value = el.getAttribute("data-copy");
+      var label =
+        el.querySelector("[data-copy-label]") ||
+        el.querySelector("span:not([class])") ||
+        null;
+      var original = label ? label.textContent : null;
+      var flash = function (text) {
+        if (!label) return;
+        label.textContent = text;
+        clearTimeout(el._copyTimer);
+        el._copyTimer = setTimeout(function () {
+          label.textContent = original;
+        }, 1600);
+      };
+      copyText(value).then(
+        function () { flash("Copied!"); },
+        function () { flash("Copy failed"); }
+      );
+    });
+  });
+
+  /* ---------- 6. Appear on scroll ---------- */
   var reveals = document.querySelectorAll(".reveal");
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

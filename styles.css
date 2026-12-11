@@ -169,6 +169,14 @@ p { margin: 0; }
 .nav-about { background: var(--line); color: var(--text); }
 .nav-about:hover { background: #343434; }
 
+.nav-item.nav-value > span:not([class]) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+
 .nav-avatar {
   width: 24px;
   height: 24px;
@@ -1059,6 +1067,49 @@ a.project { text-decoration: none; color: inherit; }
   color: var(--text-muted);
 }
 
+/* contact rows (about page) ------------------------------- */
+
+.contact-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-ico {
+  display: flex;
+  color: var(--text-muted);
+  flex: none;
+}
+
+.contact-label {
+  width: 52px;
+  flex: none;
+  font-size: 12px;
+  letter-spacing: -0.02em;
+  color: var(--text-muted);
+}
+
+.contact-value {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  text-decoration: none;
+  min-width: 0;
+}
+.contact-value:hover { color: var(--twitter); }
+
+.contact-row .copy-btn { margin-left: auto; flex: none; }
+
 @media (max-width: 1199px) {
   .content-inner.is-about { padding: 74px 36px 0; }
   .about-hero-photo { height: 300px; }
@@ -1076,6 +1127,9 @@ a.project { text-decoration: none; color: inherit; }
   .about-role { font-size: 15px; }
   .about-facts { grid-template-columns: 1fr; gap: 0; }
   .about-h2 { font-size: 22px; }
+  .contact-row { flex-wrap: wrap; row-gap: 4px; }
+  .contact-value { font-size: 14px; }
+  .contact-label { width: 46px; }
 }
 
 @media (max-width: 380px) {
